@@ -31,13 +31,28 @@ My interests span backend development, machine learning, computer vision, LLM-po
 
 ---
 
+
 ## Technical Toolkit
 
 <table width="100%">
   <tr>
     <td width="33.33%" valign="top">
       <h3>Languages</h3>
-      <hr>
+    </td>
+    <td width="33.33%" valign="top">
+      <h3>AI & Machine Learning</h3>
+    </td>
+    <td width="33.33%" valign="top">
+      <h3>Backend & APIs</h3>
+    </td>
+  </tr>
+  <tr>
+    <td><hr></td>
+    <td><hr></td>
+    <td><hr></td>
+  </tr>
+  <tr>
+    <td valign="top">
       <ul>
         <li>Python</li>
         <li>Java</li>
@@ -47,9 +62,7 @@ My interests span backend development, machine learning, computer vision, LLM-po
         <li>SQL</li>
       </ul>
     </td>
-    <td width="33.33%" valign="top">
-      <h3>AI & Machine Learning</h3>
-      <hr>
+    <td valign="top">
       <ul>
         <li>Machine Learning</li>
         <li>Deep Learning</li>
@@ -59,9 +72,7 @@ My interests span backend development, machine learning, computer vision, LLM-po
         <li>Model Evaluation</li>
       </ul>
     </td>
-    <td width="33.33%" valign="top">
-      <h3>Backend & APIs</h3>
-      <hr>
+    <td valign="top">
       <ul>
         <li>FastAPI</li>
         <li>REST APIs</li>
@@ -75,7 +86,21 @@ My interests span backend development, machine learning, computer vision, LLM-po
   <tr>
     <td width="33.33%" valign="top">
       <h3>Data & Analytics</h3>
-      <hr>
+    </td>
+    <td width="33.33%" valign="top">
+      <h3>Databases</h3>
+    </td>
+    <td width="33.33%" valign="top">
+      <h3>Cloud & DevOps</h3>
+    </td>
+  </tr>
+  <tr>
+    <td><hr></td>
+    <td><hr></td>
+    <td><hr></td>
+  </tr>
+  <tr>
+    <td valign="top">
       <ul>
         <li>Pandas & NumPy</li>
         <li>Statistical Analysis</li>
@@ -85,9 +110,7 @@ My interests span backend development, machine learning, computer vision, LLM-po
         <li>Power BI & Tableau</li>
       </ul>
     </td>
-    <td width="33.33%" valign="top">
-      <h3>Databases</h3>
-      <hr>
+    <td valign="top">
       <ul>
         <li>PostgreSQL</li>
         <li>MySQL</li>
@@ -97,16 +120,14 @@ My interests span backend development, machine learning, computer vision, LLM-po
         <li>Elasticsearch</li>
       </ul>
     </td>
-    <td width="33.33%" valign="top">
-      <h3>Cloud & DevOps</h3>
-      <hr>
+    <td valign="top">
       <ul>
         <li>Microsoft Azure</li>
-        <li>Azure ML & Databricks</li>
+        <li>Azure ML</li>
+        <li>Azure Databricks</li>
         <li>Azure DevOps / CI/CD</li>
         <li>AWS</li>
-        <li>Docker</li>
-        <li>Git & GitHub</li>
+        <li>Docker & Git</li>
       </ul>
     </td>
   </tr>
