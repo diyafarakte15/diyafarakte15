@@ -154,4 +154,25 @@ My interests span backend development, machine learning, computer vision, LLM-po
 ---
 
 
+---
+
+## Philosophy
+
+### ⚡ Engineering Manifesto
+
+- **Build with Purpose:** Create solutions that solve meaningful real-world problems.
+- **Think Beyond Code:** Design systems with scalability, efficiency, and maintainability in mind.
+- **Stay Curious:** Continuously explore emerging technologies and challenge conventional thinking.
+- **Embrace Innovation:** Combine software engineering, AI, and machine learning to build intelligent solutions.
+- **Keep It Simple:** Write clean, readable, and reliable code without unnecessary complexity.
+- **Never Stop Improving:** Learn, experiment, build, and evolve with every challenge.
+
+<p align="center">
+  <strong><i>"Great engineering isn't just about building things that work. It's about building things that matter."</i></strong>
+</p>
+
+---
+
+
+
 <p align="center"><i>Thanks for stopping by — feel free to explore my repositories or connect!</i></p>
