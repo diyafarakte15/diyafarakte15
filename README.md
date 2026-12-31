@@ -1,4 +1,4 @@
-# Diya Farakte — Software Engineering & AI/ML
+<h1 align="center">Diya Farakte — Software Engineering & AI/ML</h1>
 
 <p align="center">
   <strong>Building intelligent applications. Engineering reliable systems. Learning continuously.</strong>
