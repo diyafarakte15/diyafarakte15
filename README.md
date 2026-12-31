@@ -33,23 +33,84 @@ My interests span backend development, machine learning, computer vision, LLM-po
 
 ## Technical Toolkit
 
-| Languages | AI & Machine Learning | Backend & APIs |
-|---|---|---|
-| Python | Machine Learning | FastAPI |
-| Java | Deep Learning | REST APIs |
-| JavaScript | Computer Vision | Node.js |
-| C / C++ / C# | Natural Language Processing | Microservices |
-| R | LLMs & RAG | API Integration |
-| SQL | Model Evaluation | System Design |
-
-| Data & Analytics | Databases | Cloud & DevOps |
-|---|---|---|
-| Pandas & NumPy | PostgreSQL | Microsoft Azure |
-| Statistical Analysis | MySQL | Azure ML & Databricks |
-| Data Processing | Microsoft SQL Server | Azure DevOps / CI/CD |
-| Apache Spark | MongoDB | AWS |
-| Hadoop | Redis | Docker |
-| Power BI & Tableau | Elasticsearch | Git & GitHub |
+<table width="100%">
+  <tr>
+    <td width="33.33%" valign="top">
+      <h3>Languages</h3>
+      <hr>
+      <ul>
+        <li>Python</li>
+        <li>Java</li>
+        <li>JavaScript</li>
+        <li>C / C++ / C#</li>
+        <li>R</li>
+        <li>SQL</li>
+      </ul>
+    </td>
+    <td width="33.33%" valign="top">
+      <h3>AI & Machine Learning</h3>
+      <hr>
+      <ul>
+        <li>Machine Learning</li>
+        <li>Deep Learning</li>
+        <li>Computer Vision</li>
+        <li>NLP</li>
+        <li>LLMs & RAG</li>
+        <li>Model Evaluation</li>
+      </ul>
+    </td>
+    <td width="33.33%" valign="top">
+      <h3>Backend & APIs</h3>
+      <hr>
+      <ul>
+        <li>FastAPI</li>
+        <li>REST APIs</li>
+        <li>Node.js</li>
+        <li>Microservices</li>
+        <li>API Integration</li>
+        <li>System Design</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.33%" valign="top">
+      <h3>Data & Analytics</h3>
+      <hr>
+      <ul>
+        <li>Pandas & NumPy</li>
+        <li>Statistical Analysis</li>
+        <li>Data Processing</li>
+        <li>Apache Spark</li>
+        <li>Hadoop</li>
+        <li>Power BI & Tableau</li>
+      </ul>
+    </td>
+    <td width="33.33%" valign="top">
+      <h3>Databases</h3>
+      <hr>
+      <ul>
+        <li>PostgreSQL</li>
+        <li>MySQL</li>
+        <li>Microsoft SQL Server</li>
+        <li>MongoDB</li>
+        <li>Redis</li>
+        <li>Elasticsearch</li>
+      </ul>
+    </td>
+    <td width="33.33%" valign="top">
+      <h3>Cloud & DevOps</h3>
+      <hr>
+      <ul>
+        <li>Microsoft Azure</li>
+        <li>Azure ML & Databricks</li>
+        <li>Azure DevOps / CI/CD</li>
+        <li>AWS</li>
+        <li>Docker</li>
+        <li>Git & GitHub</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
