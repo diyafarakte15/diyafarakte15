@@ -1,7 +1,9 @@
 <h1 align="center">Diya Farakte — Software Engineering & AI/ML</h1>
 
 <p align="center">
-  <strong>Building intelligent applications. Engineering reliable systems. Learning continuously.</strong>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=1000&lines=Building+intelligent+applications.;Engineering+reliable+systems.;Exploring+AI%2C+ML+%26+emerging+technologies." alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
