@@ -69,13 +69,5 @@ My interests span backend development, machine learning, computer vision, LLM-po
 
 ---
 
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/diyafarakte)
-- [Portfolio](https://diyafarakte15.wixsite.com/portfolio)
-- [GitHub](https://github.com/diyafarakte15)
-- [Email](mailto:diya.work2605@gmail.com)
-
----
 
 <p align="center"><i>Thanks for stopping by — feel free to explore my repositories or connect!</i></p>
